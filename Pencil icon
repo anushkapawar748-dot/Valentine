@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Be My Valentine ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+    .box {
+      background: white;
+      padding: 35px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      position: relative;
+    }
+    h1 { color: #ff4d6d; }
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      border-radius: 12px;
+      border: none;
+      margin: 10px;
+      cursor: pointer;
+    }
+    .yes { background: #ff4d6d; color: white; }
+    .no {
+      background: #999;
+      color: white;
+      position: absolute;
+    }
+    .from {
+      margin-top: 15px;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>Be my Valentine, Viraj ❤️</h1>
+
+    <button class="yes" onclick="alert('Yayyy 🥰 Viraj said YES! ❤️')">
+      Yes 💖
+    </button>
+
+    <button class="no" onmouseover="moveNo()">
+      No 😜
+    </button>
+
+    <div class="from">— From Anushka 💕</div>
+  </div>
+
+<script>
+  function moveNo() {
+    const btn = document.querySelector('.no');
+    btn.style.left = Math.random() * 250 + 'px';
+    btn.style.top = Math.random() * 200 + 'px';
+  }
+</script>
+</body>
+</html>
